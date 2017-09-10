@@ -5,6 +5,7 @@ Upload a `*.tar.gz` archive which contains the following file structure:
 problem_name
 ├── meta.json
 ├── prob.md
+├── checker.cpp (optional)
 └── testdata
     ├── 01.in
     ├── 01.out
@@ -40,3 +41,6 @@ The following is an example.
 
 #### testdata
 This directory contains all input-output pairs that the submissions will be tested with.
+
+#### checker.cpp (optional)
+You can also provide a customized checker program. We use [MikeMirzayanov/testlib](https://github.com/MikeMirzayanov/testlib) to write our checker function. To write your own checker function, refer to the github page or our [default checker](https://github.com/tzupengwang/adajudge/blob/master/src/server/cfiles/default_checker.cpp).
